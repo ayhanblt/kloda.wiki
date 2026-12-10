@@ -1,6 +1,6 @@
 ### Dil / Language
-- [Türkçe Dokümantasyon](Home)
-- [English Documentation](Documentation-EN)
+- [Türkçe Dokümantasyon](Kloda Dokümantasyon)
+- [English Documentation](Kloda Documentation)
 
 ---
 
